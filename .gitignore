@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Secrets
+.env
+
+# Vector store (re-built from books — no need to commit)
+data/vector_db/
+
+# Inference outputs (large PNGs)
+inference_outputs/
+
+# OS
+.DS_Store
+Thumbs.db

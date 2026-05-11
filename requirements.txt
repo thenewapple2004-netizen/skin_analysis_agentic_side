@@ -1,0 +1,25 @@
+# RAG stack
+langchain
+langchain-community
+langchain-chroma
+langchain-anthropic
+langchain-huggingface
+chromadb
+sentence-transformers
+pypdf
+
+# API
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# UI (optional)
+streamlit
+
+# LLM clients
+openai            # also used as the OpenAI-compatible Groq client
+
+# Utilities
+python-dotenv
+Pillow
